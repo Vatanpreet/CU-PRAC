@@ -1,2 +1,2 @@
-branching theory and commands
+workflow of git with commands
 
